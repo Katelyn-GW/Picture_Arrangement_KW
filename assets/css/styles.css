@@ -1,0 +1,117 @@
+img {
+  height: 200px;
+  display: inline-block;
+}
+
+#sunset {
+ position: relative;
+ width: 900px;
+ height: auto;
+ float: center;
+}
+
+#art {
+  position: absolute;
+  bottom: 10px;
+  width: auto;
+  height:200px;
+  right:20px;
+  z-index: 6;
+  
+}
+
+#clock {
+  position: absolute;
+  top: 50px;
+  z-index: 3;
+  right:20px;
+}
+
+#tree {
+position: absolute;
+z-index: 1;
+right: 30px;
+bottom: 30px;
+width: 400px;
+height: auto;
+}
+
+#hands {
+ position: absolute;
+ left:50px;
+ bottom: 100px;
+ width: auto;
+ height:60px;
+ z-index: 4;
+}
+
+#yard {
+  position: absolute;
+  bottom: 10px;
+  width: auto;
+  height:400px;
+  left:10px;
+  
+}
+
+#sunset2 {
+ position: absolute;
+ z-index: 0;
+ top: 80px;
+ right: 25px;
+ width: 900px;
+ height: auto;
+ float: center;
+  
+}
+
+#church {
+ position: absolute;
+ left:5px;
+ bottom: 50px;
+ width: 20%;
+ height:auto;
+ z-index: 3;
+  
+}
+
+#park {
+ transform: scaleX(-1);
+ position: absolute;
+ right:400px;
+ bottom: 30px;
+ width: auto;
+ height:690px;
+  
+}
+
+#street {
+ transform: scaleX(-1);
+ position: absolute;
+ z-index: 2;
+ right:300px;
+ margin: 100px auto;
+ width: auto;
+ bottom: 100px;
+ height: 300px;
+  
+}
+
+#church2 {
+  position: absolute;
+  left:345px;
+  bottom: 50px;
+  width: 20%;
+  height:auto;
+  
+}
+
+#dance {
+ position: absolute;
+ left:600px;
+ bottom: 100px;
+ width: auto;
+ height:60px;
+ z-index: 4;
+  
+}
